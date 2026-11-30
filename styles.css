@@ -94,7 +94,7 @@ footer .wrap{align-items:center}
 /* ---- hero device showcase (preview) ---- */
 .hero{padding-bottom:24px}
 .hero .lead{margin-bottom:8px}
-.hero .showcase{margin:36px auto 80px}
+.hero .showcase{margin:36px auto 120px}
 .showcase{position:relative;display:flex;justify-content:center;align-items:center;margin:44px auto 0;--mw:270px;--mh:calc(var(--mw)*2.17 + 22px)}
 .device{--w:var(--mw);width:var(--w);padding:11px;background:#0b0b0d;border-radius:calc(var(--w)*.16);
   box-shadow:0 0 0 1.5px #3b3b40 inset,0 0 0 1px rgba(255,255,255,.06),0 40px 70px rgba(0,0,0,.45),0 10px 20px rgba(0,0,0,.25);position:relative}
