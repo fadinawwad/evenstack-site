@@ -93,7 +93,7 @@ footer .wrap{align-items:center}
 
 /* ---- hero device showcase (preview) ---- */
 .hero{padding-bottom:24px}
-.hero .lead{margin-bottom:8px}
+.hero .lead{margin-bottom:8px;max-width:760px;text-wrap:balance}
 .hero .showcase{margin:36px auto 120px}
 .showcase{position:relative;display:flex;justify-content:center;align-items:center;margin:44px auto 0;--mw:270px;--mh:calc(var(--mw)*2.17 + 22px)}
 .device{--w:var(--mw);width:var(--w);padding:11px;background:#0b0b0d;border-radius:calc(var(--w)*.16);
