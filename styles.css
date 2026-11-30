@@ -139,12 +139,16 @@ footer .wrap{align-items:center}
 .hero-logo img{height:clamp(130px,22vw,190px);width:auto;display:block;margin:0 auto}
 
 /* Unfolded Fold mockup (right side of the hero fan) */
-.fan .device.r.fold{--w:calc(var(--mw)*1.5);padding:9px;border-radius:calc(var(--w)*.055);margin-left:-60px;align-self:center;transform:rotate(6deg) translateY(40px)}
+.fan .device.r.fold{--w:calc(var(--mw)*1.9);padding:10px;border-radius:calc(var(--w)*.055);margin-left:-70px;align-self:center;transform:rotate(6deg) translateY(40px)}
 .device.fold .scr{aspect-ratio:1100/685;border-radius:calc(var(--w)*.035)}
 .device.fold img{height:100%;object-fit:cover}
 .hinge{position:absolute;z-index:2;top:0;bottom:0;left:50%;width:2px;margin-left:-1px;background:linear-gradient(90deg,rgba(0,0,0,.28),rgba(255,255,255,.07));pointer-events:none}
 .cam{position:absolute;z-index:2;top:7px;left:76%;width:8px;height:8px;border-radius:50%;background:#000}
 @media (max-width:600px){
-  .fan .device.r.fold{--w:calc(var(--mw)*1.3);padding:6px;margin-left:-44px;transform:rotate(6deg) translateY(26px)}
+  .fan .device.r.fold{--w:calc(var(--mw)*1.55);padding:6px;margin-left:-50px;transform:rotate(6deg) translateY(26px)}
   .cam{top:5px;width:6px;height:6px}
 }
+/* keep the main phone centred under the headline now the Fold is wider */
+.hero .showcase.fan{transform:translateX(calc(var(--mw)*.47))}
+@media (max-width:600px){.hero .showcase.fan{transform:translateX(calc(var(--mw)*.23))}}
+html,body{overflow-x:clip}
