@@ -165,3 +165,36 @@ html,body{overflow-x:clip}
 @media (min-width:601px){.hero .showcase.fan{--mw:min(340px,26vw)}}
 .hero .showcase.fan{width:100vw;margin-left:calc(50% - 50vw);margin-right:calc(50% - 50vw)}
 .fan .device{flex-shrink:0}
+
+/* How it works stepper */
+.how{padding:40px 0 72px;text-align:center}
+.how-title{font-size:clamp(30px,5vw,46px);letter-spacing:-.02em;margin:0 0 36px;line-height:1.1}
+.how-title em{font-style:normal;color:#7BE3A0}
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:22px;position:relative}
+.steps::before{content:"";position:absolute;top:34px;left:16%;right:16%;border-top:3px dashed rgba(255,255,255,.35);z-index:0}
+.step{position:relative;z-index:1;background:var(--card);color:var(--ink);border-radius:24px;padding:58px 22px 22px;margin-top:34px;box-shadow:0 14px 34px rgba(0,0,0,.28);transition:transform .25s ease}
+.step:hover{transform:translateY(-6px) rotate(-.6deg)}
+.step:nth-child(2):hover{transform:translateY(-6px) rotate(.6deg)}
+.step .num{--s:68px;position:absolute;top:-34px;left:50%;margin-left:-34px;filter:drop-shadow(0 6px 10px rgba(0,0,0,.3));transition:transform .5s ease}
+.step:hover .num{transform:rotate(180deg)}
+.step .num b{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:#fff;font-size:24px;font-weight:700;z-index:2}
+.step:hover .num b{transform:rotate(-180deg)}
+.step .num b{transition:transform .5s ease}
+.step h3{margin:6px 0 6px;font-size:20px;letter-spacing:-.01em}
+.step p{margin:0 0 18px;color:var(--mute);font-size:15px;line-height:1.45}
+.mini{background:#0f5c3a;color:#fff;border-radius:16px;padding:14px;text-align:left;font-size:14px}
+.mini .row{display:flex;align-items:center;gap:10px;padding:4px 0}
+.mini .row .chip{--s:26px}
+.mini .row span{font-weight:600}
+.mini .tot{margin-top:8px;padding-top:8px;border-top:1px solid rgba(255,255,255,.18);font-weight:700;color:#7BE3A0}
+.mini .tx{display:flex;justify-content:space-between;padding:7px 0;border-bottom:1px solid rgba(255,255,255,.12)}
+.mini .tx:last-child{border-bottom:0}
+.mini .tx b{color:#7BE3A0}
+.mini.chat{background:#111317;display:flex;flex-direction:column;gap:8px}
+.bub{align-self:flex-start;background:#2a2d33;border-radius:14px;padding:8px 12px;max-width:85%;line-height:1.4}
+.bub.me{align-self:flex-end;background:#2fb56a}
+.bub b{display:block;font-size:12px;opacity:.9}
+@media (max-width:760px){
+  .steps{grid-template-columns:1fr;gap:44px;max-width:420px;margin:0 auto}
+  .steps::before{top:0;bottom:0;left:50%;right:auto;border-top:0;border-left:3px dashed rgba(255,255,255,.35)}
+}
