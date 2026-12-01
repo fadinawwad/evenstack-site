@@ -162,7 +162,7 @@ html,body{overflow-x:clip}
   .fan{--mw:118px}
   .fan .device.l{margin-right:2px}.fan .device.r{margin-left:2px}
 }
-@media (min-width:601px){.hero .showcase.fan{--mw:min(340px,26vw)}}
+@media (min-width:601px){.hero .showcase.fan{--mw:min(300px,23vw)}}
 .hero .showcase.fan{width:100vw;margin-left:calc(50% - 50vw);margin-right:calc(50% - 50vw)}
 .fan .device{flex-shrink:0}
 
@@ -171,7 +171,7 @@ html,body{overflow-x:clip}
 .how-title{font-size:clamp(30px,5vw,46px);letter-spacing:-.02em;margin:0 0 36px;line-height:1.1}
 .how-title em{font-style:normal;color:#7BE3A0}
 .steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:22px;position:relative}
-.steps::before{content:"";position:absolute;top:34px;left:16%;right:16%;border-top:3px dashed rgba(255,255,255,.35);z-index:0}
+.steps::before{content:"";position:absolute;top:calc(50% + 17px);left:16%;right:16%;border-top:4px dashed rgba(255,255,255,.6);z-index:0}
 .step{position:relative;z-index:1;background:var(--card);color:var(--ink);border-radius:24px;padding:58px 22px 22px;margin-top:34px;box-shadow:0 14px 34px rgba(0,0,0,.28);transition:transform .25s ease}
 .step:hover{transform:translateY(-6px) rotate(-.6deg)}
 .step:nth-child(2):hover{transform:translateY(-6px) rotate(.6deg)}
