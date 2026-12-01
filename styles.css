@@ -122,10 +122,10 @@ footer .wrap{align-items:center}
 .fan{align-items:flex-end}
 .fan .device.l,.fan .device.r{--w:calc(var(--mw)*.84);z-index:1}
 .fan .device.l{margin-right:-40px;transform:rotate(-8deg) translateY(-24px)}
-.fan .device.r{margin-left:-40px;transform:rotate(8deg) translateY(14px)}
+.fan .device.r{margin-left:-8px;transform:rotate(5deg) translateY(14px)}
 @media (max-width:600px){
   .fan{--mw:160px}.fan .device{padding:6px}
-  .fan .device.l{margin-right:-34px}.fan .device.r{margin-left:-34px}
+  .fan .device.l{margin-right:-34px}.fan .device.r{margin-left:-6px}
   .fan .isl{height:12px;top:6px}
 }
 
@@ -149,6 +149,6 @@ footer .wrap{align-items:center}
   .cam{top:5px;width:6px;height:6px}
 }
 /* keep the main phone centred under the headline now the Fold is wider */
-.hero .showcase.fan{transform:translateX(calc(var(--mw)*.4))}
-@media (max-width:600px){.hero .showcase.fan{transform:translateX(calc(var(--mw)*.17))}}
+.hero .showcase.fan{transform:none}
+
 html,body{overflow-x:clip}
