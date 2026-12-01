@@ -155,10 +155,10 @@ html,body{overflow-x:clip}
 
 /* Symmetric hero fan: same-size phones, centre straight, sides tilted out */
 .fan .device.l,.fan .device.r{--w:var(--mw);z-index:1}
-.fan .device.l{margin-right:-14px;transform:rotate(-7deg) translateY(28px)}
-.fan .device.r{margin-left:-14px;transform:rotate(7deg) translateY(28px)}
-.fan .device.main{transform:none}
+.fan .device.l{margin-right:10px;transform:rotate(-7deg) translateY(28px)}
+.fan .device.r{margin-left:10px;transform:rotate(7deg) translateY(28px)}
+.fan .device.main{--w:calc(var(--mw)*1.1);z-index:2;transform:none}
 @media (max-width:600px){
-  .fan{--mw:128px}
-  .fan .device.l{margin-right:-8px}.fan .device.r{margin-left:-8px}
+  .fan{--mw:118px}
+  .fan .device.l{margin-right:2px}.fan .device.r{margin-left:2px}
 }
