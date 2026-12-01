@@ -162,3 +162,4 @@ html,body{overflow-x:clip}
   .fan{--mw:118px}
   .fan .device.l{margin-right:2px}.fan .device.r{margin-left:2px}
 }
+@media (min-width:601px){.hero .showcase.fan{--mw:min(330px,27vw)}}
