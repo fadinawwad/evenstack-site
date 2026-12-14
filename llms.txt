@@ -11,6 +11,7 @@
 - Count chips by colour; custom chip colours and values; preset chip sets
 - Who sends whom: settles everyone in the fewest transfers, with a shareable text summary
 - Cash out anytime: a player leaving early can be counted and settled mid-game
+- Auto-balance: once everyone else is counted, the last player is settled with one tap so the table balances
 - Shot clock; blind timer with levels and pause (Pro); poker hand rankings (Pro)
 - Saved games, game history and a season leaderboard (Pro)
 - Many currencies (Pro); designed for foldable phones (iPhone Duo, Galaxy Z Fold)
