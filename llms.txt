@@ -16,6 +16,9 @@
 - Many currencies (Pro); designed for foldable phones (iPhone Duo, Galaxy Z Fold)
 
 ## Pages
+- [How to settle a home poker game](https://evenstack.app/guides/settle-home-poker-game.html)
+- [Poker chip values for a $25 buy-in](https://evenstack.app/guides/poker-chip-values-25-buy-in.html)
+- [Blind structure for a home poker game](https://evenstack.app/guides/home-game-blind-structure.html)
 - [Home](https://evenstack.app/): what the app does, screenshots, download links
 - [Support](https://evenstack.app/support.html): help and contact (support@evenstack.app)
 - [Privacy Policy](https://evenstack.app/privacy.html)
