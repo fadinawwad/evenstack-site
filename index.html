@@ -35,7 +35,8 @@ h1 span{color:#6EFF8C}
 .badges{display:flex;gap:14px;justify-content:center;margin-top:30px}
 .b{height:54px;border-radius:12px;background:#000;border:1px solid #5b605e;display:flex;align-items:center;gap:10px;padding:0 18px}
 .b div{line-height:1.05}.b small{font-size:10px}.b b{font-size:19px;font-weight:600;display:block}
-.phones{position:relative;height:640px;margin-top:56px}
+.phwrap{display:flex;justify-content:center}
+.phones{position:relative;flex:none;width:1210px;height:640px;margin-top:56px}
 .ph{position:absolute;background:#050606;border:2px solid #3a3d40;box-shadow:0 30px 70px rgba(0,0,0,.7);overflow:hidden}
 .ph img{width:100%;height:100%;object-fit:cover;object-position:top;display:block}
 .lab{position:absolute;bottom:-34px;left:0;right:0;text-align:center;font-size:13px;color:#8a8f8c}
@@ -61,7 +62,7 @@ footer a{color:#9ba09d;margin-left:24px;text-decoration:none}
  h1{font-size:44px;letter-spacing:-1.5px}
  .sub{font-size:16px!important}
  .badges{gap:10px}.badges img{height:42px!important}
- .phones{zoom:.34;width:1200px;height:760px!important;margin:90px 0 0 -40px!important}
+ .phones{zoom:.32;height:760px!important;margin:90px 0 0!important}
  section{padding-top:70px}
  h2{font-size:32px;letter-spacing:-.8px}
  .grid{grid-template-columns:1fr;gap:12px;margin-top:26px}
@@ -73,7 +74,7 @@ footer a{color:#9ba09d;margin-left:24px;text-decoration:none}
  footer{flex-direction:column;gap:14px;padding:36px 0 40px}footer a{margin:0 18px 0 0}
 }
 
-html{scroll-behavior:smooth}a{color:inherit}nav a{color:#9ba09d}nav a:hover,footer a:hover{color:#fff}
+html,body{overflow-x:hidden}html{scroll-behavior:smooth}a{color:inherit}nav a{color:#9ba09d}nav a:hover,footer a:hover{color:#fff}
 img{max-width:none}
 </style>
 </head>
@@ -84,17 +85,17 @@ img{max-width:none}
 <h1>Enjoy your game.<br><span>We do the math.</span></h1>
 <p class=sub>EvenStack runs your home game: seat the table, track rebuys, count chips, and see exactly who sends whom, in the fewest transfers.</p>
 <div class=badges style="align-items:flex-start"><a href="https://apps.apple.com/app/id6841705776"><img src="/app-store-badge.png" alt="Download on the App Store" style="height:54px;display:block"></a><div style="display:flex;flex-direction:column;align-items:center"><img src="/google-play-badge.png" alt="Get it on Google Play (coming soon)" style="height:54px;display:block"><div style="margin-top:8px;font-size:12px;color:#8a8f8c;letter-spacing:.08em">COMING SOON</div></div></div>
-<div class=phones style="height:720px"><img src="/img/v2/duo-closed.png" alt="EvenStack setup screen on a folded iPhone Duo" style="position:absolute;left:120px;top:97px;width:360px;height:auto;transform:rotate(-6deg);z-index:1;filter:drop-shadow(0 30px 50px rgba(0,0,0,.7))"><img src="/img/v2/ip18-game.png" alt="EvenStack game table on iPhone" loading="lazy" style="position:absolute;left:753px;top:56px;width:285px;height:auto;transform:rotate(6deg);z-index:1;filter:drop-shadow(0 30px 50px rgba(0,0,0,.7))"><img src="/img/v2/ip18-settle.png" alt="Who sends whom screen on iPhone" style="position:absolute;left:435px;top:0;width:340px;height:auto;z-index:3;filter:drop-shadow(0 30px 50px rgba(0,0,0,.7))"></div>
+<div class=phwrap><div class=phones style="height:720px"><img src="/img/v2/duo-closed.png" alt="EvenStack setup screen on a folded iPhone Duo" style="position:absolute;left:150px;top:97px;width:360px;height:auto;transform:rotate(-6deg);z-index:1;filter:drop-shadow(0 30px 50px rgba(0,0,0,.7))"><img src="/img/v2/ip18-game.png" alt="EvenStack game table on iPhone" loading="lazy" style="position:absolute;left:790px;top:56px;width:285px;height:auto;transform:rotate(6deg);z-index:1;filter:drop-shadow(0 30px 50px rgba(0,0,0,.7))"><img src="/img/v2/ip18-settle.png" alt="Who sends whom screen on iPhone" style="position:absolute;left:435px;top:0;width:340px;height:auto;z-index:3;filter:drop-shadow(0 30px 50px rgba(0,0,0,.7))"></div></div>
 </div>
 <section id=features>
 <h2>Everything the host needs.<br><span class=k>Nothing they don’t.</span></h2>
 <div class=grid>
-<div class=f><i>♠</i><h3>A real table</h3><p>Players sit around the felt with their own colours. Tap a seat to rebuy or count their chips.</p></div>
-<div class=f><i>⇄</i><h3>Who sends whom</h3><p>Everyone’s net in seconds, settled in the fewest transfers. Share it to the group chat as text.</p></div>
-<div class=f><i>⏲</i><h3>Blind timer<span class=new>NEW</span></h3><p>Blinds go up on schedule while you play. Pick 10–30 minute levels, pause anytime, and hear when they rise.</p></div>
-<div class=f><i>↗</i><h3>Cash out anytime<span class=new>NEW</span></h3><p>Someone heading home? Count their chips, cash them out or pass the chips to another player. The totals still add up.</p></div>
-<div class=f><i>⏱</i><h3>Shot clock</h3><p>A big, clear hand timer for players who take forever.</p></div>
-<div class=f><i>🂡</i><h3>Hand rankings</h3><p>Every hand, best to worst, for the friend who always asks.</p></div>
+<div class=f><i><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3C9 7 5 9 5 13a3.5 3.5 0 0 0 6 2.4L10 20h4l-1-4.6A3.5 3.5 0 0 0 19 13c0-4-4-6-7-10z" fill="currentColor" stroke="none"/></svg></i><h3>A real table</h3><p>Players sit around the felt with their own colours. Tap a seat to rebuy or count their chips.</p></div>
+<div class=f><i><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h15M15 4l4 4-4 4"/><path d="M20 16H5M9 12l-4 4 4 4"/></svg></i><h3>Who sends whom</h3><p>Everyone’s net in seconds, settled in the fewest transfers. Share it to the group chat as text.</p></div>
+<div class=f><i><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="9" cy="8" rx="6" ry="2.5"/><path d="M3 8v8c0 1.4 2.7 2.5 6 2.5s6-1.1 6-2.5V8"/><path d="M3 12c0 1.4 2.7 2.5 6 2.5s6-1.1 6-2.5"/><path d="M20 11V3M17.5 5.5 20 3l2.5 2.5"/></svg></i><h3>Blind timer<span class=new>NEW</span></h3><p>Blinds go up on schedule while you play. Pick 10–30 minute levels, pause anytime, and hear when they rise.</p></div>
+<div class=f><i><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 4H6a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h4"/><path d="M15 8l4 4-4 4M19 12H9"/></svg></i><h3>Cash out anytime<span class=new>NEW</span></h3><p>Someone heading home? Count their chips, cash them out or pass the chips to another player. The totals still add up.</p></div>
+<div class=f><i><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2.5M9 2h6"/></svg></i><h3>Shot clock</h3><p>A big, clear hand timer for players who take forever.</p></div>
+<div class=f><i><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M12 8.5c-1.4 1.8-3 2.6-3 4.2a1.6 1.6 0 0 0 3 .8 1.6 1.6 0 0 0 3-.8c0-1.6-1.6-2.4-3-4.2z" fill="currentColor" stroke="none"/></svg></i><h3>Hand rankings</h3><p>Every hand, best to worst, for the friend who always asks.</p></div>
 </div></section>
 <section class=split>
 <div style="flex:1"><h2>Made for foldables.</h2><p class=sub style="margin:18px 0 0;text-align:left">Unfold your phone and the table stays in view while you count chips beside it, with the menu tucked along the right edge. Folded, tall or wide, the table reshapes to fit.</p></div>
