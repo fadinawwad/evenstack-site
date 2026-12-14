@@ -3,7 +3,7 @@
 > EvenStack is a mobile app for hosts of home poker cash games. It seats players around a virtual table, tracks buy-ins and rebuys, counts each player's chips by colour at the end of the night, and shows who sends whom in the fewest money transfers, balanced to the cent. It does not handle money or real-money gambling; it is a calculator and organizer for an in-person game.
 
 - Platforms: iPhone (App Store: https://apps.apple.com/app/id6841705776). Android (Google Play) is coming soon.
-- Price: free to download. EvenStack Pro is a one-time US$4.99 in-app purchase (no subscription). Pro unlocks the blind timer, saved games, game history, the season leaderboard, hand rankings, currencies, and 5 or more chip colours.
+- Price: free to download. EvenStack Pro is a one-time US$4.99 in-app purchase (no subscription). Pro unlocks unlimited players, the blind timer, saved games, game history, the season leaderboard, hand rankings, currencies, and 5 or more chip colours.
 - Made by: Fadi Awwad, an independent developer in Toronto, Canada.
 
 ## Features
